@@ -17,6 +17,8 @@ offline-first tools that run anywhere.
 
 | Project | Description |
 |---|---|
+| [diagram-workbench](https://github.com/holiday260527/diagram-workbench) | Offline single-file diagram editor — plain language in, editable flowchart / architecture diagram out, export SVG/PNG |
+| [github-weekly-digest](https://github.com/holiday260527/github-weekly-digest) | Zero-dependency Python script that snapshots GitHub trending and focus topics into a weekly digest |
 | [Azure-Security-Operations-Lab](https://github.com/holiday260527/Azure-Security-Operations-Lab) | Personal cloud security lab — Azure Firewall, segmented VNets, log collection and detections, provisioned with Terraform |
 | [Cybersecurity-Playbooks](https://github.com/holiday260527/Cybersecurity-Playbooks) | Bilingual (EN / 中文) knowledge base on security assessment, detection engineering, DFIR and operations |
 
@@ -39,6 +41,8 @@ Current personal project: a bilingual CISSP practice app (kept private while stu
 
 | 项目 | 说明 |
 |---|---|
+| [diagram-workbench](https://github.com/holiday260527/diagram-workbench)（自动画图工作台） | 离线单文件画图工具：自然语言进，流程图 / 架构图出，导出 SVG/PNG |
+| [github-weekly-digest](https://github.com/holiday260527/github-weekly-digest) | 零依赖 Python 脚本：把 GitHub 本周趋势和关注领域抓成周报数据表 |
 | [Azure-Security-Operations-Lab](https://github.com/holiday260527/Azure-Security-Operations-Lab) | 个人云安全实验环境 —— Azure 防火墙、VNet 分区、日志采集与检测规则，Terraform 编排 |
 | [Cybersecurity-Playbooks](https://github.com/holiday260527/Cybersecurity-Playbooks) | 中英双语安全知识库：安全评估、检测工程、数字取证与安全运营 |
 
